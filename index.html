@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Calorie Counter & Health Tracker</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="header">
+    <h1>Calorie Counter & Health Tracker</h1>
+    <nav class="nav" aria-label="Main">
+      <a href="#meals" class="nav-link" data-page="meals">Meals</a>
+      <a href="#activities" class="nav-link" data-page="activities">Activities</a>
+      <a href="#todo" class="nav-link" data-page="todo">To-Do</a>
+      <a href="#blood" class="nav-link" data-page="blood">Blood</a>
+      <a href="#reports" class="nav-link active" data-page="reports">Reports</a>
+    </nav>
+  </header>
+
+  <main class="main">
+    <section id="page-meals" class="page" hidden>
+      <div id="meal-form-container"></div>
+      <div id="meal-list-container"></div>
+    </section>
+
+    <section id="page-activities" class="page" hidden>
+      <div id="activity-form-container"></div>
+      <div id="activity-list-container"></div>
+    </section>
+
+    <section id="page-todo" class="page" hidden>
+      <div id="todo-form-container"></div>
+      <div id="todo-list-container"></div>
+    </section>
+
+    <section id="page-blood" class="page" hidden>
+      <div id="blood-form-container"></div>
+      <div id="blood-list-container"></div>
+      <div id="blood-tests-container"></div>
+    </section>
+
+    <section id="page-reports" class="page">
+      <div id="reports-container"></div>
+    </section>
+  </main>
+
+  <div id="chatbot-container" class="chatbot-root"></div>
+
+  <script src="js/storage.js"></script>
+  <script src="js/food-database.js"></script>
+  <script src="js/tips.js"></script>
+  <script src="js/meal-logger.js"></script>
+  <script src="js/activity-tracker.js"></script>
+  <script src="js/todo-list.js"></script>
+  <script src="js/blood-glucose.js"></script>
+  <script src="js/blood-tests.js"></script>
+  <script src="js/reports.js"></script>
+  <script src="js/chatbot.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
